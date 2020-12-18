@@ -6,3 +6,4 @@ English
 French
 
 [**Configuration Bungeecord**](https://github.com/Swisscypher/smartqueue-api/wiki/Configuration-Bungeecord)
+[**Permissions**](https://github.com/Swisscypher/smartqueue-api/wiki/Permissions)

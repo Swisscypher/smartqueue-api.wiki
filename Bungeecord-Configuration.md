@@ -11,7 +11,7 @@ queues:
   - name: 'queue2'
     destination: 'srv2'
     waiting: 2000
-    need-priority: false`
+    need-priority: false
 ```
 
 * **lang** (string) Language file used for displaying text (located inside the _lang_ directory)
